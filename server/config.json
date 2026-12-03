@@ -1,0 +1,54 @@
+{
+  "port": 8787,
+  "rounds": 3,
+  "agents": [
+    {
+      "id": "gpt",
+      "name": "GPT-5.1",
+      "role": "规划",
+      "color": "#8b5cf6",
+      "base_url": "https://api.openai.com/v1",
+      "api_key_env": "OPENAI_API_KEY",
+      "model": "gpt-5.1",
+      "desc": "拆解需求、给整体方案与步骤",
+      "mock": true,
+      "temperature": 0.7
+    },
+    {
+      "id": "grok",
+      "name": "Grok-4",
+      "role": "执行",
+      "color": "#f59e0b",
+      "base_url": "https://api.x.ai/v1",
+      "api_key_env": "XAI_API_KEY",
+      "model": "grok-4",
+      "desc": "动手实现、给可执行命令与代码",
+      "mock": true,
+      "temperature": 0.7
+    },
+    {
+      "id": "claude",
+      "name": "Claude Opus 4.5",
+      "role": "审查",
+      "color": "#f97316",
+      "base_url": "https://your-gateway.example.com/v1",
+      "api_key_env": "GATEWAY_API_KEY",
+      "model": "claude-opus-4-5",
+      "desc": "挑漏洞、压风险、指出前提条件",
+      "mock": true,
+      "temperature": 0.5
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini 3 Pro",
+      "role": "整合",
+      "color": "#22d3ee",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "api_key_env": "GEMINI_API_KEY",
+      "model": "gemini-3-pro-preview",
+      "desc": "多模态理解、汇总成最终结论",
+      "mock": true,
+      "temperature": 0.6
+    }
+  ]
+}
